@@ -1,51 +1,40 @@
-# Publications & Research — Yanuar Arifin Ilham
+# Publications and Research
 
-Academic papers, manuscripts, and research reports I wrote or co-authored as an Information Systems undergraduate at Universitas Pembangunan Nasional "Veteran" Jakarta.
+Papers, manuscripts, and course reports by Yanuar Arifin Ilham, Information Systems undergraduate at Universitas Pembangunan Nasional "Veteran" Jakarta. These are academic course papers and manuscripts, not peer-reviewed journal publications unless stated otherwise.
 
-**Browse online:** https://pluuvv.github.io/publications/
+| Paper | Authors | Type | PDF |
+| --- | --- | --- | --- |
+| Analisis Bottleneck dalam Proses Bisnis: Tinjauan Literatur tentang Metode Deteksi, Penyebab, dan Penerapannya | Yanuar Arifin Ilham | IEEE-format literature review, 2 pages | [PDF](papers/bottleneck-analysis-literature-review.pdf) |
+| Analisis dan Perancangan Knowledge Management System untuk Optimalisasi Layanan Pelanggan PT Kereta Api Indonesia (Persero) | Liaurentino, Muhammad Nafis Dwi Noviansyah, Deo Putra Garcia, Yanuar Arifin Ilham, Zachran Zubairy | Knowledge Management course report, 55 pages | [PDF](papers/kms-pt-kai-customer-service.pdf) |
+| Pembangunan Data Warehouse dan Otomatisasi Pipeline ETL untuk Pengelolaan dan Analisis Data Rumah Sakit | Yanuar Arifin Ilham, Muhammad Farel Eganuru Beale, Aryasatya Ramadhan, Muhammad Fawwaz Ferdian Satriadi | Journal manuscript, 8 pages | [PDF](papers/hospital-data-warehouse-etl.pdf) |
+| Pemantauan Permintaan Ride-Hailing NYC dari Data TLC H2 2025: Integrasi Cuaca, Penanda Hari Libur, dan Evaluasi Siaga Pengemudi | Yanuar Arifin Ilham, Muhammad Bagas Farshaldy, Dhaifulloh Raihan Zayyan | Journal manuscript, 10 pages | [PDF](papers/gotrans-nyc-tlc-demand-analysis.pdf) |
 
-| # | Paper | Authors | Type | Year | PDF |
-|---|-------|---------|------|------|-----|
-| 1 | Analisis Bottleneck dalam Proses Bisnis: Tinjauan Literatur tentang Metode Deteksi, Penyebab, dan Penerapannya | Yanuar Arifin Ilham | IEEE-format literature review, 2 pages | 2026 | [PDF](papers/bottleneck-analysis-literature-review.pdf) |
-| 2 | Analisis dan Perancangan Knowledge Management System untuk Optimalisasi Layanan Pelanggan PT Kereta Api Indonesia (Persero) | Liaurentino, Muhammad Nafis Dwi Noviansyah, Deo Putra Garcia, Yanuar Arifin Ilham, Zachran Zubairy | Knowledge Management course project report, 55 pages | 2026 | [PDF](papers/kms-pt-kai-customer-service.pdf) |
-| 3 | Pembangunan Data Warehouse dan Otomatisasi Pipeline ETL untuk Pengelolaan dan Analisis Data Rumah Sakit | Yanuar Arifin Ilham, Muhammad Farel Eganuru Beale, Aryasatya Ramadhan, Muhammad Fawwaz Ferdian Satriadi | Journal manuscript, 8 pages | 2026 | [PDF](papers/hospital-data-warehouse-etl.pdf) |
-| 4 | Pemantauan Permintaan Ride-Hailing NYC dari Data TLC H2 2025: Integrasi Cuaca, Penanda Hari Libur, dan Evaluasi Siaga Pengemudi | Yanuar Arifin Ilham, Muhammad Bagas Farshaldy, Dhaifulloh Raihan Zayyan | Journal manuscript, 10 pages | 2026 | [PDF](papers/gotrans-nyc-tlc-demand-analysis.pdf) |
+All four documents are dated December 2026. Author order follows the original documents.
 
-## Details
+## 1. Bottleneck analysis literature review
 
-### 1. Analisis Bottleneck dalam Proses Bisnis: Tinjauan Literatur tentang Metode Deteksi, Penyebab, dan Penerapannya
-*English: Bottleneck Analysis in Business Processes: A Literature Review on Detection Methods, Causes, and Applications*
+A two-page IEEE-format literature review, single author. It compares flow analysis, Little's Law, active-period detection, and process mining as approaches to finding bottlenecks and diagnosing their causes. The closing section proposes a five-step analysis workflow and states that the workflow has not been tested empirically.
 
-- **Author:** Yanuar Arifin Ilham (single author)
-- **Format:** IEEE-format paper, 2 pages, December 2026
-- **Summary:** Compares flow analysis, Little's Law, active-period detection, and process mining approaches to bottleneck detection and root-cause diagnosis, then synthesizes a five-step analysis workflow from the reviewed methods. The paper states explicitly that the workflow has not yet been tested empirically.
-- **PDF:** [papers/bottleneck-analysis-literature-review.pdf](papers/bottleneck-analysis-literature-review.pdf)
+[Read the PDF](papers/bottleneck-analysis-literature-review.pdf)
 
-### 2. Analisis dan Perancangan Knowledge Management System untuk Optimalisasi Layanan Pelanggan PT Kereta Api Indonesia (Persero)
+## 2. Knowledge Management System for PT Kereta Api Indonesia (Persero)
 
-- **Authors:** Liaurentino, Muhammad Nafis Dwi Noviansyah, Deo Putra Garcia, Yanuar Arifin Ilham, Zachran Zubairy
-- **Format:** Knowledge Management course project report, 55 pages, December 2026
-- **Summary:** Knowledge assessment and knowledge gap analysis of KAI customer service (KAI 121 and CSOS) across people, process, and technology, followed by a KMS design: knowledge capture and codification artefacts (decision tree for complaints, refunds, reschedules, and service recovery; operational FAQ), RBAC-governed KMS features, a prototype of the KAI 121 Service Knowledge Portal, alignment with the AKHLAK culture, implementation roadmap, risk mitigation, ethics and data privacy, and KM success metrics.
-- **PDF:** [papers/kms-pt-kai-customer-service.pdf](papers/kms-pt-kai-customer-service.pdf)
+A 55-page Knowledge Management course report by five authors. The report assesses customer service knowledge at KAI 121 and CSOS across people, process, and technology, then designs a KMS for PT KAI customer service. The design includes a decision tree for complaints, refunds, reschedules, and service recovery, an operational FAQ, RBAC-governed features, a prototype of the KAI 121 Service Knowledge Portal, an implementation roadmap, risk mitigation, and KM success metrics.
 
-### 3. Pembangunan Data Warehouse dan Otomatisasi Pipeline ETL untuk Pengelolaan dan Analisis Data Rumah Sakit
+[Read the PDF](papers/kms-pt-kai-customer-service.pdf)
 
-- **Authors:** Yanuar Arifin Ilham, Muhammad Farel Eganuru Beale, Aryasatya Ramadhan, Muhammad Fawwaz Ferdian Satriadi
-- **Format:** Journal manuscript, 8 pages, December 2026
-- **Summary:** End-to-end hospital data pipeline with Pentaho Data Integration, PostgreSQL 16, and Prefect 3 orchestration. 55,500 raw records (May 2019–August 2024) become 54,860 validated rows in a star schema (1 fact table, 5 dimensions) with 4 KPI marts, 16 data quality rules, retry policies, fault injection, and stress testing. Reported throughput is 46,709 rows/second with peak memory below 100 MB.
-- **Code:** https://github.com/Pluuvv/hospital-data-platform
-- **PDF:** [papers/hospital-data-warehouse-etl.pdf](papers/hospital-data-warehouse-etl.pdf)
+## 3. Hospital data warehouse and ETL pipeline manuscript
 
-### 4. Pemantauan Permintaan Ride-Hailing NYC dari Data TLC H2 2025: Integrasi Cuaca, Penanda Hari Libur, dan Evaluasi Siaga Pengemudi
+An eight-page journal manuscript by four authors. It documents the hospital data pipeline built with Pentaho Data Integration, PostgreSQL 16, and Prefect 3: 55,500 raw records, 54,860 validated rows, a star schema with four KPI marts, 16 data quality rules, fault injection, and stress testing. The manuscript reports 46,709 rows per second throughput with peak memory below 100 MB.
 
-- **Authors:** Yanuar Arifin Ilham, Muhammad Bagas Farshaldy, Dhaifulloh Raihan Zayyan
-- **Format:** Journal manuscript, 10 pages, December 2026
-- **Summary:** Joins 122,594,493 raw NYC TLC HVFHV trip records (July–December 2025; 122,560,411 clean trips, 99.97% retained) with hourly Open-Meteo weather (4,416 bins, 262 pickup zones). Three baselines are compared with four direct HistGradientBoosting configurations over eight 168-hour rolling-origin folds (6 November–31 December 2025). Weather as a forecast proxy did not lower error; holiday indicators reduced ML error in holiday weeks; Seasonal Median recorded the lowest holiday-week MAE. Operational priorities: holiday weeks, the 18:00 peak, and airport zones (LaGuardia and JFK).
-- **Code:** https://github.com/Pluuvv/GoTrans
-- **PDF:** [papers/gotrans-nyc-tlc-demand-analysis.pdf](papers/gotrans-nyc-tlc-demand-analysis.pdf)
+[Read the PDF](papers/hospital-data-warehouse-etl.pdf) · [Code and pipeline](https://github.com/Pluuvv/hospital-data-platform)
 
-## Notes
+## 4. NYC TLC ride-hailing demand manuscript
 
-- These are academic course papers and manuscripts, not peer-reviewed journal publications unless stated otherwise.
-- Co-authored works are shared for portfolio purposes; author order follows the original documents.
-- For questions or collaboration: [LinkedIn](https://www.linkedin.com/in/yanuararifinilham) · [GitHub](https://github.com/Pluuvv) · [Portfolio](https://pluuvv.github.io/Portofolio/)
+A ten-page journal manuscript by three authors. It covers 122,560,411 clean NYC TLC HVFHV trips from July to December 2025 joined with hourly Open-Meteo weather across 262 pickup zones. Three baselines are compared with four HistGradientBoosting configurations over eight 168-hour rolling-origin folds. Weather as a forecast proxy did not lower error, holiday indicators helped in holiday weeks, and Seasonal Median recorded the lowest holiday-week MAE. The operational discussion covers holiday weeks, the 18:00 peak, and airport zones.
+
+[Read the PDF](papers/gotrans-nyc-tlc-demand-analysis.pdf) · [Code and pipeline](https://github.com/Pluuvv/GoTrans)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/yanuararifinilham) · [GitHub](https://github.com/Pluuvv) · [Portfolio](https://pluuvv.github.io/Portofolio/)
